@@ -5,7 +5,7 @@ This is the USB board inside the SEAL Kit.  Below is a photo for reference.
 
 ![USB-6008 Board in SEAL Kit](https://user-images.githubusercontent.com/34612646/102170287-d9592e80-3e48-11eb-8fc4-3c6806391332.jpg)
 
-This board is responsible for communicating with the SEAL Kit.  In order to develop this software we must have a thorough understanding of how to communicate with this board.  As time progresses this page will be updated to reflect new developments in our understanding on how to communicate with this board.
+This board is responsible for communicating with the SEAL Kit.  In order to develop this software we must have a thorough understanding of how to communicate with this board.  As time progresses this wiki will be updated to reflect new developments in our understanding on how to communicate with this board.
 
 Below is a set of resources which will be useful in better understanding this board.
 
