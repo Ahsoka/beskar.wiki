@@ -97,3 +97,4 @@ Device Status:     0x0000
 * USB-6008 Specifications: https://www.ni.com/pdf/manuals/375295c.pdf
 * Info about AI-FIFO: https://en.wikipedia.org/wiki/FIFO_(computing_and_electronics)
 * What is a Driver: https://docs.microsoft.com/en-us/windows-hardware/drivers/gettingstarted/what-is-a-driver-
+* NI-DAQmx 20.1 Documentation: https://www.ni.com/documentation/en/ni-daqmx/20.1/manual
