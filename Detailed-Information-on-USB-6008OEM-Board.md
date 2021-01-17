@@ -92,6 +92,9 @@ Device Status:     0x0000
 ```
 (source: https://sigrok.org/wiki/NI_USB-6008/Info)
 
+### Schematic/Pinout of USB 6008OEM
+![Schematic of USB 6008OEM](https://zone.ni.com/images/reference/en-XX/help/370466AH-01/6008_6009_pinout.gif)
+
 ### Resources
 * National Instruments USB-6008 Product Page: https://www.ni.com/en-us/support/model.usb-6008.html
 * USB-6008 Specifications: https://www.ni.com/pdf/manuals/375295c.pdf
