@@ -190,7 +190,7 @@ The results and discussion above all refer to the process of starting and stoppi
 In addition to knowing the order in which the LEDs flash, it also important to know the delay between each LED flash.  The approach which I took in acquiring this data is by filming the flashing LEDs using slow motion.  Then I could count the frames between each LED flash to determine the time it took between each flash.  I did this measurement twice for **Cycle 1** and received different results in each case which made applying the knowledge learned from these observations more difficult to apply, which led to issues, like [#2](https://github.com/Ahsoka/beskar/issues/2).  Due the time-consuming process of  counting frames in one of the data tables is incomplete.  Unfortunately, I was unable to collect any data for **Cycle 2**, however it appears that **Cycle 1** and **Cycle 2** have similar delays between LED flashes 
 <table>
 <tr><th>Trial 1 — 120 Frames Per Seconds (FPS)<br>
-Filmed on OnePlus 2;
+Filmed on the <a href="https://www.gsmarena.com/oneplus_2-6902.php">OnePlus 2</a>;
 <a href="https://drive.google.com/drive/folders/1_rz87Sv5QYubHRzuHizUvoML4X01Jf4y">link to frames</a>
 </th>
 </tr>
@@ -270,7 +270,7 @@ Filmed on OnePlus 2;
 
 <table>
 <th>Trial 2 — 240 Frames Per Second (FPS)<br>
-Filmed on iPhone SE;
+Filmed on the <a href="https://www.gsmarena.com/apple_iphone_se_(2020)-10170.php">iPhone SE 2nd Generation</a>;
 <a href="https://drive.google.com/drive/folders/17xo6-hk7e9A20iholqGlWtGahCC82vX7">link to frames</a>
 <br>
 </th>
