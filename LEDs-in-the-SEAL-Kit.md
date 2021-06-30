@@ -348,7 +348,7 @@ Filmed on the <a href="https://www.gsmarena.com/apple_iphone_se_(2020)-10170.php
 
 *(since we are using a 240 FPS camera each measurement above is accurate to within 0.0041666... of a second)*
 
-Here we can see there is a somewhat noticeable difference between the two trials conducted.  Testing with values from each trial it appears values from trial 1 are more likely to work and a slightly modified average of the values in trial 1 is used in the current SEAL kit software (see the `on_ok_button_clicked` method in [`pages.py`](https://github.com/Ahsoka/beskar/blob/main/beskar/pages.py).
+Here we can see there is a somewhat noticeable difference between the two trials conducted.  Testing with values from each trial it appears values from trial 1 are more likely to work and a slightly modified average of the values in trial 1 is used in the current SEAL kit software (see the `on_ok_button_clicked` method in [`pages.py`](https://github.com/Ahsoka/beskar/blob/main/beskar/pages.py)).
 
 ### Limitations in Controlling the LEDs
 As can be deduced from above the current method of activating LEDs is extremely limiting, at least with regards to precise control of each LED.  It is not possible to precisely control the LEDs. Currently, we can only start a cycle and prevent a new cycle from starting.  However, this limitation might end up being of no concern to us anyway since the cycles are presumably designed specifically with our experiments in mind meaning there is no need for precise control over the LEDs.  As time progresses this page will be updated to reflect new developments in our understanding of controlling the LEDs including whether or not precise control over the LEDs is possible.
