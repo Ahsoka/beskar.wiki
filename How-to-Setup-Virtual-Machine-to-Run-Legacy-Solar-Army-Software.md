@@ -1,5 +1,5 @@
 ### Installing VirtualBox and Setting up Virtual Environment
-1. First you will need to install VirtualBox, which you can install from [here](https://download.virtualbox.org/virtualbox/6.1.16/VirtualBox-6.1.16-140961-Win.exe) (for Windows, VirtualBox version 6.1.16).
+1. First you will need to install VirtualBox, which you can install from [here](https://download.virtualbox.org/virtualbox/6.1.22/VirtualBox-6.1.22-144080-Win.exe) (for Windows, VirtualBox version 6.1.22).
 
 2. Run the setup exe.  The default configuration options do not need to be changed.
 
