@@ -1,4 +1,4 @@
-Today I ([@Ahsoka](https://github.com/Ahsoka)) managed to create a simple program that connects to the USB-6008OEM Board in the SEAL kit!
+I ([@Ahsoka](https://github.com/Ahsoka)) managed to create a simple program that connects to the USB-6008OEM Board in the SEAL kit!
 
 Here is a cleaned-up version of the code I used:
 ```py
