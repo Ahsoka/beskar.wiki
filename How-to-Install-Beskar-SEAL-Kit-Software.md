@@ -1,6 +1,6 @@
 ### Installing Beskar SEAL Kit Software
 
-1. Install setup executable file from this [here](https://github.com/Ahsoka/beskar/releases/latest).
+1. Install setup executable file from this [here](https://github.com/Ahsoka/beskar/releases/latest).  Scroll all the way to the bottom of the page and you will see the link to download the file.  Note, the file has an `.exe` extension.
 
 2. Open the file.
 
