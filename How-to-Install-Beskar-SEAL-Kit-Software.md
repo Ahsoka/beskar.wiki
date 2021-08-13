@@ -16,4 +16,6 @@
 
    ![Windows Defender Popup Run anyway Annotation](https://user-images.githubusercontent.com/34612646/129313626-f957b140-7507-401f-8b37-7f8fed410ae0.png)
 
+6. Congratulations you have successfully installed the Beskar software!
+
 <!-- Images sourced from: https://www.itsupportguides.com/knowledge-base/windows-10/windows-defender-smartscreen-prevented-an-unrecognized-app-error/ -->
