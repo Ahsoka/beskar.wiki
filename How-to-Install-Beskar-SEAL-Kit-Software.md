@@ -21,3 +21,6 @@
 7. Congratulations you have successfully installed the Beskar software!
 
 <!-- Images sourced from: https://www.itsupportguides.com/knowledge-base/windows-10/windows-defender-smartscreen-prevented-an-unrecognized-app-error/ -->
+
+### Install SEAL Kit Drives [Optional]
+8. If you plan to use the software with a SEAL kit, you will additionally need to install drivers along with the software. You can install these drivers from [here](https://www.ni.com/en-us/support/downloads/drivers/download.ni-daqmx.html#348669).
